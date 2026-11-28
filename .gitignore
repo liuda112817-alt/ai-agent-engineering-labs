@@ -1,0 +1,42 @@
+# ---------- 密钥与本地配置 ----------
+.env
+.env.*
+!.env.example
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.python-version
+
+# ---------- 生成数据：SQLite 及其附属文件 ----------
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+*.db-shm
+*.db-wal
+
+# ---------- 向量库 ----------
+chroma_data/
+chroma_lab_data/
+
+# ---------- 模型权重与缓存 ----------
+models/
+huggingface/
+.hf_cache/
+.cache/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+
+# ---------- 编辑器与系统文件 ----------
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

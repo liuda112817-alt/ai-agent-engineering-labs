@@ -1,0 +1,7 @@
+# 04 Memory / Context 阶段直接依赖
+langgraph==1.2.18
+langgraph-checkpoint==4.3.1
+langgraph-checkpoint-sqlite==3.1.2
+langchain-core==1.7.1
+langchain-deepseek==1.1.1
+python-dotenv==1.2.2
